@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://sharey.org/UeJtrA.svg"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://www.leipzig.de/_assets/74dc7f3d48b9b3e9733c15783f1c75b6/Images/Stadt-Leipzig-Logo.svg",
+      "resourceTypes": ["image", "media", "other", "main_frame", "sub_frame", "stylesheet", "script", "xmlhttprequest"]
+    }
+  }
+]
