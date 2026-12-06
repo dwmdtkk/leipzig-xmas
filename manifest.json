@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Leipzig-Logo-Tausch",
+  "name": "leipzig-xmas Firefox Add-On",
   "version": "1.0",
   "description": "Ersetzt das Stadt-Leipzig-Logo durch sharey.org/UeJtrA.svg",
   "permissions": [
