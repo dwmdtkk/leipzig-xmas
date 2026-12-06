@@ -9,8 +9,9 @@
       }
     },
     "condition": {
-      "urlFilter": "_assets/74dc7f3d48b9b3e9733c15783f1c75b6/Images/Stadt-Leipzig-Logo.svg",
-      "resourceTypes": ["image", "media", "other", "main_frame", "sub_frame", "stylesheet", "script", "xmlhttprequest"]
+      "regexFilter": "^https://www\\.leipzig\\.de/_assets/[0-9a-f]+/Images/Stadt-Leipzig-Logo\\.svg$",
+      "excludedInitiatorDomains": ["sharey.org"],
+      "resourceTypes": ["image", "media", "other", "sub_frame", "stylesheet"]
     }
   }
 ]
