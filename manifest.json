@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Leipzig-Logo-Tausch",
+  "version": "1.0",
+  "description": "Ersetzt das Stadt-Leipzig-Logo durch sharey.org/UeJtrA.svg",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://www.leipzig.de/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "logo_swap",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
