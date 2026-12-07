@@ -10,7 +10,7 @@
     },
     "condition": {
       "regexFilter": "^https://www\\.leipzig\\.de/_assets/[0-9a-f]+/Images/Stadt-Leipzig-Logo\\.svg$",
-      "excludedInitiatorDomains": ["sharey.org"],
+      "excludedInitiatorDomains": ["killakuh.lima-city.de"],
       "resourceTypes": ["image", "media", "other", "sub_frame", "stylesheet"]
     }
   }
