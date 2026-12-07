@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>leipzig-xmas – Einstellungen</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 46rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.5;
+    }
+    h1 { font-size: 1.3rem; }
+    h2 { font-size: 1.05rem; margin-top: 2rem; }
+    fieldset {
+      border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+      border-radius: 6px;
+      margin: 0 0 1.5rem;
+      padding: 1rem;
+    }
+    label { display: block; margin: 0.5rem 0 0.15rem; font-weight: 600; }
+    input[type="text"] {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0.35rem 0.5rem;
+      font-family: ui-monospace, monospace;
+      font-size: 0.9rem;
+    }
+    .hint { font-size: 0.85rem; opacity: 0.75; margin: 0.15rem 0 0.75rem; }
+    .error {
+      color: #c0392b;
+      font-size: 0.85rem;
+      margin: 0.25rem 0 0.5rem;
+      min-height: 1.2em;
+      white-space: pre-line;
+    }
+    .success { color: #1e8449; font-size: 0.9rem; min-height: 1.2em; }
+    ul.rules { list-style: none; padding: 0; }
+    ul.rules li {
+      border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+      padding: 0.6rem 0;
+    }
+    .rule-pattern {
+      font-family: ui-monospace, monospace;
+      font-size: 0.85rem;
+      word-break: break-all;
+    }
+    .rule-arrow { opacity: 0.6; }
+    .rule-row { display: flex; align-items: center; gap: 0.75rem; }
+    .rule-row .text { flex: 1; min-width: 0; }
+    button { cursor: pointer; }
+    .disabled .rule-pattern { opacity: 0.45; text-decoration: line-through; }
+  </style>
+</head>
+<body>
+  <h1>Redirect-Regeln</h1>
+  <p>
+    Jede Regel leitet Anfragen, die auf ein Muster passen, auf eine Ziel-URL um.
+    Der eingebaute Standard (Stadt-Leipzig-Logo → Weihnachtslöwe) bleibt aktiv;
+    deine Regeln greifen zusätzlich mit höherer Priorität.
+  </p>
+
+  <fieldset>
+    <legend><strong>Neue Regel hinzufügen</strong></legend>
+    <label for="pattern">Muster (Wildcard: <code>*</code> für beliebige Zeichen)</label>
+    <input type="text" id="pattern" placeholder="https://www.leipzig.de/_assets/*/Images/Stadt-Leipzig-Logo.svg" />
+    <p class="hint">
+      Muss mit <code>http://</code>, <code>https://</code> oder <code>*://</code> beginnen.
+      Erlaubte Zeichen: Buchstaben, Ziffern und <code>-._~:/?#[]@!$&amp;'()+,;=%*</code>.
+    </p>
+    <div class="error" id="pattern-error"></div>
+
+    <label for="target">Ziel-URL (Ersatz-Ressource)</label>
+    <input type="text" id="target" placeholder="https://example.org/ersatz.svg" />
+    <p class="hint">Muss eine vollständige URL mit http oder https sein.</p>
+    <div class="error" id="target-error"></div>
+
+    <button id="add">Regel hinzufügen</button>
+    <span class="success" id="status"></span>
+  </fieldset>
+
+  <h2>Aktive Regeln</h2>
+  <ul class="rules" id="rule-list"></ul>
+  <p class="hint" id="empty-hint">Noch keine eigenen Regeln vorhanden.</p>
+
+  <script src="options.js"></script>
+</body>
+</html>
