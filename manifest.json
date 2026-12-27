@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "leipzig-xmas Firefox Add-On",
-  "version": "1.2",
-  "description": "Ersetzt Web-Ressourcen auf beliebigen Web-Seitens durch eigene statische Ressourcen. Regeln sind in den Add-on-Einstellungen konfigurierbar.",
+  "version": "1.61",
+  "description": "Ersetzt Web-Ressourcen auf beliebigen Webseiten durch eigene statische Ressourcen. Einzelne Links werden dauerhaft in links.json gespeichert und gelesen; eigene Regeln zusätzlich per Export/Import als Datei.",
   "permissions": [
     "declarativeNetRequest",
     "storage"
